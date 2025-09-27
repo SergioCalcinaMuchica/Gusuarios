@@ -1,0 +1,6 @@
+projectKey=gestion-usuarios
+serverUrl=http://localhost:9000
+serverVersion=25.9.0.112764
+dashboardUrl=http://localhost:9000/dashboard?id=gestion-usuarios
+ceTaskId=23256a51-acf6-42d5-85f4-7893ec214327
+ceTaskUrl=http://localhost:9000/api/ce/task?id=23256a51-acf6-42d5-85f4-7893ec214327
